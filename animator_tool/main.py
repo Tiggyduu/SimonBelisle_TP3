@@ -1,9 +1,13 @@
-import random
 from animator_tool import ui
+from animator_tool import animator
 from maya import cmds
 
+tool_window = None
+
 def on_generate():
-     print("yo")
+    print("yo")
+    if tool_window is not None:
+        animator.generate_animation(tool_window)
 
 def main():
     global tool_window
