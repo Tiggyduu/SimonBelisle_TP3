@@ -1,4 +1,5 @@
 from animator_tool import ui, animator
+# Importe ui.py et animator.py à partir du dossier
 
 # Initie tool_window à None pour que le if tool_window: puisse détecter si une fenêtre existe déjà
 tool_window = None
