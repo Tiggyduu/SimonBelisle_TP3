@@ -53,40 +53,40 @@ class RandomAnimationGenerator(QWidget):
         translate_parameters = QGroupBox("Translate Parameters")
         translate_layout = QGridLayout(translate_parameters)
 
-        # Min x
+        # Min x translation
         self.translate_min_x = QSpinBox()
         self.translate_min_x.setRange(-10000, 10000)
         self.translate_min_x.setValue(0)
-        # Min y
+        # Min y translation
         self.translate_min_y = QSpinBox()
         self.translate_min_y.setRange(-10000, 10000)
         self.translate_min_y.setValue(0)
-        # Min z
+        # Min z translation
         self.translate_min_z = QSpinBox()
         self.translate_min_z.setRange(-10000, 10000)
         self.translate_min_z.setValue(0)
 
-        # Max x
+        # Max x translation
         self.translate_max_x = QSpinBox()
         self.translate_max_x.setRange(-10000, 10000)
         self.translate_max_x.setValue(0)
-        # Max y
+        # Max y translation
         self.translate_max_y = QSpinBox()
         self.translate_max_y.setRange(-10000, 10000)
         self.translate_max_y.setValue(0)
-        # Max z
+        # Max z translation
         self.translate_max_z = QSpinBox()
         self.translate_max_z.setRange(-10000, 10000)
         self.translate_max_z.setValue(0)
 
-        # Min
+        # Min translation
         translate_layout.addWidget(QLabel("Min X:"), 0, 0)
         translate_layout.addWidget(self.translate_min_x, 0, 1)
         translate_layout.addWidget(QLabel("Min Y:"), 0, 2)
         translate_layout.addWidget(self.translate_min_y, 0, 3)
         translate_layout.addWidget(QLabel("Min Z:"), 0, 4)
         translate_layout.addWidget(self.translate_min_z, 0, 5)
-        # Max
+        # Max translation
         translate_layout.addWidget(QLabel("Max X:"), 1, 0)
         translate_layout.addWidget(self.translate_max_x, 1, 1)
         translate_layout.addWidget(QLabel("Max Y:"), 1, 2)
@@ -102,40 +102,40 @@ class RandomAnimationGenerator(QWidget):
         rotate_parameters = QGroupBox("Rotate Parameters")
         rotate_layout = QGridLayout(rotate_parameters)
 
-        # Min x
+        # Min x rotation
         self.rotate_min_x = QSpinBox()
         self.rotate_min_x.setRange(-10000, 10000)
         self.rotate_min_x.setValue(0)
-        # Min y
+        # Min y rotation
         self.rotate_min_y = QSpinBox()
         self.rotate_min_y.setRange(-10000, 10000)
         self.rotate_min_y.setValue(0)
-        # Min z
+        # Min z rotation
         self.rotate_min_z = QSpinBox()
         self.rotate_min_z.setRange(-10000, 10000)
         self.rotate_min_z.setValue(0)
 
-        # Max x
+        # Max x rotation
         self.rotate_max_x = QSpinBox()
         self.rotate_max_x.setRange(-10000, 10000)
         self.rotate_max_x.setValue(0)
-        # Max y
+        # Max y rotation
         self.rotate_max_y = QSpinBox()
         self.rotate_max_y.setRange(-10000, 10000)
         self.rotate_max_y.setValue(0)
-        # Max z
+        # Max z rotation
         self.rotate_max_z = QSpinBox()
         self.rotate_max_z.setRange(-10000, 10000)
         self.rotate_max_z.setValue(0)
 
-        # Min
+        # Min rotation
         rotate_layout.addWidget(QLabel("Min X:"), 0, 0)
         rotate_layout.addWidget(self.rotate_min_x, 0, 1)
         rotate_layout.addWidget(QLabel("Min Y:"), 0, 2)
         rotate_layout.addWidget(self.rotate_min_y, 0, 3)
         rotate_layout.addWidget(QLabel("Min Z:"), 0, 4)
         rotate_layout.addWidget(self.rotate_min_z, 0, 5)
-        # Max
+        # Max rotation
         rotate_layout.addWidget(QLabel("Max X:"), 1, 0)
         rotate_layout.addWidget(self.rotate_max_x, 1, 1)
         rotate_layout.addWidget(QLabel("Max Y:"), 1, 2)
@@ -151,40 +151,40 @@ class RandomAnimationGenerator(QWidget):
         scale_parameters = QGroupBox("Scale Parameters")
         scale_layout = QGridLayout(scale_parameters)
 
-        # Min x
+        # Min x scale
         self.scale_min_x = QSpinBox()
         self.scale_min_x.setRange(-10000, 10000)
-        self.scale_min_x.setValue(0)
-        # Min y
+        self.scale_min_x.setValue(1)
+        # Min y scale
         self.scale_min_y = QSpinBox()
         self.scale_min_y.setRange(-10000, 10000)
-        self.scale_min_y.setValue(0)
-        # Min z
+        self.scale_min_y.setValue(1)
+        # Min z scale
         self.scale_min_z = QSpinBox()
         self.scale_min_z.setRange(-10000, 10000)
-        self.scale_min_z.setValue(0)
+        self.scale_min_z.setValue(1)
 
-        # Max x
+        # Max x scale
         self.scale_max_x = QSpinBox()
         self.scale_max_x.setRange(-10000, 10000)
-        self.scale_max_x.setValue(0)
-        # Max y
+        self.scale_max_x.setValue(1)
+        # Max y scale
         self.scale_max_y = QSpinBox()
         self.scale_max_y.setRange(-10000, 10000)
-        self.scale_max_y.setValue(0)
-        # Max z
+        self.scale_max_y.setValue(1)
+        # Max z scale
         self.scale_max_z = QSpinBox()
         self.scale_max_z.setRange(-10000, 10000)
-        self.scale_max_z.setValue(0)
+        self.scale_max_z.setValue(1)
 
-        # Min
+        # Min scale
         scale_layout.addWidget(QLabel("Min X:"), 0, 0)
         scale_layout.addWidget(self.scale_min_x, 0, 1)
         scale_layout.addWidget(QLabel("Min Y:"), 0, 2)
         scale_layout.addWidget(self.scale_min_y, 0, 3)
         scale_layout.addWidget(QLabel("Min Z:"), 0, 4)
         scale_layout.addWidget(self.scale_min_z, 0, 5)
-        # Max
+        # Max scale
         scale_layout.addWidget(QLabel("Max X:"), 1, 0)
         scale_layout.addWidget(self.scale_max_x, 1, 1)
         scale_layout.addWidget(QLabel("Max Y:"), 1, 2)
@@ -199,5 +199,6 @@ class RandomAnimationGenerator(QWidget):
         self.generate = QPushButton("Generate")
         self.layout.addWidget(self.generate)
 
+# Crée une message box qui affiche un message custom
 def error(message, parent = None):
     QMessageBox.warning(parent, "Warning", str(message))
