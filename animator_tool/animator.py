@@ -207,3 +207,4 @@ def verify(tool_window):
 
     # Retourne True s'il n'y a pas d'erreur
     return True
+# correction
