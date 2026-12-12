@@ -202,3 +202,4 @@ class RandomAnimationGenerator(QWidget):
 # Crée une message box qui affiche un message custom
 def error(message, parent = None):
     QMessageBox.warning(parent, "Warning", str(message))
+# correction
